@@ -1,29 +1,55 @@
 <!DOCTYPE html>
-<html>
+<html lang="sq">
 <head>
 <meta charset="UTF-8">
-<title>Redirecting…</title>
+<title>Vazhdo</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
-<body>
 
-<p style="text-align:center;font-family:Arial">
-Po hapet linku… ⏳
-</p>
+<body style="
+margin:0;
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+background:#FFFC00;
+font-family:Arial, sans-serif;
+">
+
+<div style="
+background:#fff;
+padding:30px;
+border-radius:16px;
+text-align:center;
+width:90%;
+max-width:320px;
+">
+
+<h2>Pothuajse gati</h2>
+
+<p>Për të vazhduar, hape linkun në browser</p>
+
+<button onclick="openInBrowser()" style="
+margin-top:15px;
+padding:14px 20px;
+font-size:16px;
+border:none;
+border-radius:10px;
+background:#000;
+color:#fff;
+width:100%;
+">
+Hap në Browser 🌐
+</button>
+
+</div>
 
 <script>
-var target = "https://t.bl-fastcdn.com/directclick/?pid=LtcOpdZ1vipde6Kf26wSmHTBHMI1";
-
-if (/Android/i.test(navigator.userAgent)) {
-  window.location.href =
-    "intent://" + target.replace(/^https?:\/\//, "") +
-    "#Intent;scheme=https;package=com.android.chrome;end";
-
-  setTimeout(function () {
-    window.location.href = target;
-  }, 1200);
-} else {
-  window.location.href = target;
+function openInBrowser() {
+  window.open(
+    "https://t.bl-fastcdn.com/directclick/?pid=LtcOpdZ1vipde6Kf26wSmHTBHMI1",
+    "_blank"
+  );
 }
 </script>
 
