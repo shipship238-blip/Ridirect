@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Redirecting…</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<p style="text-align:center;font-family:Arial">
+Po hapet linku… ⏳
+</p>
+
+<script>
+var target = "https://t.bl-fastcdn.com/directclick/?pid=LtcOpdZ1vipde6Kf26wSmHTBHMI1";
+
+if (/Android/i.test(navigator.userAgent)) {
+  window.location.href =
+    "intent://" + target.replace(/^https?:\/\//, "") +
+    "#Intent;scheme=https;package=com.android.chrome;end";
+
+  setTimeout(function () {
+    window.location.href = target;
+  }, 1200);
+} else {
+  window.location.href = target;
+}
+</script>
+
+</body>
+</html>
